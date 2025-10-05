@@ -1,0 +1,53 @@
+{
+  "name": "sigorta-acentesi",
+  "version": "1.0.0",
+  "description": "Modern PWA destekli sigorta acente yönetim sistemi - Kasko ve trafik sigortası teklif alma, müşteri yönetimi ve araç takibi",
+  "main": "server/src/index.ts",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm start",
+    "build": "npm run build:client && npm run build:server",
+    "build:client": "cd client && npm run build",
+    "build:server": "cd server && npm run build",
+    "install-all": "npm install && cd server && npm install && cd ../client && npm install",
+    "start": "npm run server",
+    "test": "cd client && npm test",
+    "lint": "cd client && npm run lint",
+    "pwa:test": "cd client && npm run build && npx serve -s build -l 3000"
+  },
+  "keywords": [
+    "sigorta",
+    "acente",
+    "kasko",
+    "trafik-sigortası",
+    "pwa",
+    "progressive-web-app",
+    "react",
+    "typescript",
+    "tailwindcss",
+    "insurance",
+    "vehicle-insurance",
+    "offline-first"
+  ],
+  "author": "Sigorta Acentesi",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kullanici-adi/sigorta-acentesi.git"
+  },
+  "bugs": {
+    "url": "https://github.com/kullanici-adi/sigorta-acentesi/issues"
+  },
+  "homepage": "https://github.com/kullanici-adi/sigorta-acentesi#readme",
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=8.0.0"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "dependencies": {
+    "@tailwindcss/postcss": "^4.1.14"
+  }
+}
